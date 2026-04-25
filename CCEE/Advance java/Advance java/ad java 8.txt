@@ -1,0 +1,901 @@
+QuestionID  :  9719         Subject Name  Enterprise Java
+Q1. The JDBC returns the query in ____________
+     1.  Resultset
+     2.  DatabaseMetadata
+     3.  preparedstatment
+     4.  calablestatement
+     Correct Answer : 1
+     Your Answer : 
+QuestionID  :  9733         Subject Name  Enterprise Java
+Q2. Select the correct mandatory sub-element of < taglib > element in web.xml
+     1.  uri
+     2.  taglib-location
+     3.  id 
+     4.  location
+     Correct Answer : 2
+     Your Answer : 
+QuestionID  :  9736         Subject Name  Enterprise Java
+Q3. What distinguishes a bean-managed persistent(BMP) enterprise bean 
+from a container-managed persistent(CMP) enterprise bean? 
+     1.  A BMP bean must implement the ejbLoad()and ejbStore methods
+     2.  A BMP bean can impliment persistence to custom datastores such as legacy systems
+     3.  A BMP bean is responsible for managing its own persistence to a persistent datastore
+     4.  All the above
+     Correct Answer : 4
+     Your Answer : 
+QuestionID  :  9739         Subject Name  Enterprise Java
+Q4. The contents of sunbeam.html are 
+< html > 
+< form method=post action= " http://localhost:7001/servlet/myservlet " > 
+Name < input type = text name= " name " > 
+< input type = submit value = click > 
+</ form > 
+The contents for myservlet are 
+import javax .servlet.*; 
+import javax .servlet.http.*; 
+import java .io.*; 
+public class myservlet extends HttpServletRequest res ,HttpServletResponse res ) throws IOException,ServletException 
+{ 
+PrintWrite out= res.getWrite(); 
+out.println("Name is "+ req.get Parameter("Name")); 
+} 
+} 
+Suppose that the user eneters name as abhishek,select the correct output generated
+     1.  Name is abhishek
+     2.  Name is null
+     3.  gives compilation error.
+     4.  Name is
+     Correct Answer : 3
+     Your Answer : 
+QuestionID  :  9746         Subject Name  Enterprise Java
+Q5. What type of enterprise bean is used to embody application processing state information?
+     1.  javax.ejb.EnterpriseBean
+     2.  java.rmi.Remote
+     3.  javax.ejb.SessionBean
+     4.  javax.ejb.EntityBean
+     Correct Answer : 3
+     Your Answer : 
+QuestionID  :  9748         Subject Name  Enterprise Java
+Q6. An exception caught in your servlet can be logged how
+     1.  log(message,throwable)
+     2.  log(message,throwable.getMessage())
+     3.  logger(message,throwable.getMessage())
+     4.  logger(message,throwable)
+     Correct Answer : 1
+     Your Answer : 
+QuestionID  :  9770         Subject Name  Enterprise Java
+Q7. < % @ page language = "java" % > 
+< % int x=0 ; 
+while ( x < = 10 ) 
+{ 
+% > 
+< % 
+} 
+% > 
+The output of the above jsp file is 
+     1.  prints 1 to 10
+     2.  prints 1 to 9
+     3.  goes in to infinite loop
+     4.  prints 10 times out.println(%=x++%>
+     Correct Answer : 3
+     Your Answer : 
+QuestionID  :  9803         Subject Name  Enterprise Java
+Q8. What does the EJB specification architecture define?
+     1.  Transaction Components
+     2.  Distributed object components
+     3.  Server-side components
+     4.  All of the above
+     Correct Answer : 4
+     Your Answer : 
+QuestionID  :  9806         Subject Name  Enterprise Java
+Q9. Is following statement true or false. 
+URL rewriting may be used when a cookies are disabled.In URL encoding the session ID 
+is included as a part of the URL.
+     Correct Answer : T
+     Your Answer : 
+QuestionID  :  9974         Subject Name  Enterprise Java
+Q10. JDBC-ODBC Bridge is multithreaded?
+     Correct Answer : F
+     Your Answer : 
+QuestionID  :  9984         Subject Name  Enterprise Java
+Q11. an array of arrays can be created 
+     Correct Answer : T
+     Your Answer : 
+QuestionID  :  10055         Subject Name  Enterprise Java
+Q12. Type II drive is called as oci driver
+     Correct Answer : T
+     Your Answer : 
+QuestionID  :  10308         Subject Name  Enterprise Java
+Q13. ________________ is major beauty of JSP
+     1.  TagLib / Custom tag
+     2.  TagLib
+     3.  presentation
+     4.  None of above
+     Correct Answer : 1
+     Your Answer : 
+QuestionID  :  10318         Subject Name  Enterprise Java
+Q14. What is the key difference between using a < jsp:forward > and HttpServletResponse.sendRedirect()?
+     1.  forward executes on the client while sendRedirect() executes on the server
+     2.  forward executes on the server while sendRedirect() executes on the client
+     3.  The two methods perform identically.
+     4.  none
+     Correct Answer : 2
+     Your Answer : 
+QuestionID  :  10458         Subject Name  Enterprise Java
+Q15. Interface "connection" helps to manage connection between java & database
+     Correct Answer : T
+     Your Answer : 
+QuestionID  :  10808         Subject Name  Enterprise Java
+Q16. What are the context initialization parameters in web-xml file
+     1.  < context-param >
+     2.  < init-param > 
+     3.  < jsp-param >
+     4.  < servlet-param >
+     Correct Answer : 1
+     Your Answer : 
+QuestionID  :  10964         Subject Name  Enterprise Java
+Q17. Which of the following are false 
+i.custom tags are user defined 
+ii.custom tags encapsulating comlex behaviour into simple and accessible form 
+iii.custom tags can manipulate jsp content 
+iv.custom tags usaually defined in 1 servlet and used in other jsp page 
+v.custom tags are available in jsp 1.0 and onwords only 
+     1.  i,ii and iv
+     2.  iv and v
+     3.  iv only
+     4.  i,ii,iii
+     Correct Answer : 2
+     Your Answer : 
+QuestionID  :  12752         Subject Name  Enterprise Java
+Q18. The purpose of the home interface for Entity Bean is to define _______ method(s).
+     1.  create
+     2.  finder
+     3.  both 1 & 2
+     4.  None of the above
+     Correct Answer : 3
+     Your Answer : 
+QuestionID  :  12757         Subject Name  Enterprise Java
+Q19. The remote interface must extend ___________
+     1.  javax.ejb.EJBObject
+     2.  javax.ejb.EJBHome
+     3.  both of the above
+     4.  none of the above
+     Correct Answer : 1
+     Your Answer : 
+QuestionID  :  12762         Subject Name  Enterprise Java
+Q20. Which option is used for extracting files from JAR file ?
+     1.  tvf
+     2.  xvf
+     3.  both 1 abd 2
+     4.  none of the above
+     Correct Answer : 2
+     Your Answer : 
+QuestionID  :  12771         Subject Name  Enterprise Java
+Q21. Multicast delivery means
+     1.  Event sources are capable of notifying as many listeners as necessary
+     2.  Event sources are capable of notifying only 10 listeners
+     3.  Event sources are not capable of notifying as many listeners as necessary
+     4.  None of the above
+     Correct Answer : 1
+     Your Answer : 
+QuestionID  :  12772         Subject Name  Enterprise Java
+Q22. Introspection uses ________ to obtain information about a bean.
+     1.  Serialization
+     2.  Reflection
+     3.  Properties
+     4.  None of the above
+     Correct Answer : 2
+     Your Answer : 
+QuestionID  :  12774         Subject Name  Enterprise Java
+Q23. Interservelette communication can be achieved using
+     1.  ServletContext
+     2.  SessionContext
+     3.  HttpServletContext
+     4.  HttpSessionContext
+     Correct Answer : 1
+     Your Answer : 
+QuestionID  :  12775         Subject Name  Enterprise Java
+Q24. __________ provides the ability to directly insert java into an HTML document
+     1.  declarations
+     2.  scriptlets
+     3.  directives
+     4.  None of the above
+     Correct Answer : 2
+     Your Answer : 
+QuestionID  :  12776         Subject Name  Enterprise Java
+Q25. The init( ) method takes ___________ object as a parameter.
+     1.  HttpServleRequest
+     2.  HttpServleResponse
+     3.  ServletConfig
+     4.  ServletResponse
+     Correct Answer : 3
+     Your Answer : 
+QuestionID  :  12782         Subject Name  Enterprise Java
+Q26. Session tracking can be achieved using
+     1.  User authorisation
+     2.  Hidden form fields
+     3.  URL Rewriting
+     4.  All of the above
+     Correct Answer : 4
+     Your Answer : 
+QuestionID  :  12786         Subject Name  Enterprise Java
+Q27. The ___________ class is used to store serialised objects
+     1.  Serialisable
+     2.  ObjectOutputStream
+     3.  Serialised
+     4.  None of the above
+     Correct Answer : 2
+     Your Answer : 
+QuestionID  :  12789         Subject Name  Enterprise Java
+Q28. The ___________ interface is the base interface for objects that create or interact with a registry server
+     1.  Remote
+     2.  UnicastRemoteObject
+     3.  Registry
+     4.  Object
+     Correct Answer : 3
+     Your Answer : 
+QuestionID  :  12794         Subject Name  Enterprise Java
+Q29. Introspection only works on
+     1.  objects
+     2.  source code
+     3.  events
+     4.  none of the above
+     Correct Answer : 1
+     Your Answer : 
+QuestionID  :  12797         Subject Name  Enterprise Java
+Q30. Properties can
+     1.  be read or set by other beans
+     2.  only be read by other beans
+     3.  only be set by other beans
+     4.  none of the above
+     Correct Answer : 1
+     Your Answer : 
+QuestionID  :  12802         Subject Name  Enterprise Java
+Q31. ___________ is a block of java code in JSP that is used define class-wide variables and methods in the generated class file
+     1.  scriplets
+     2.  declarations
+     3.  element
+     4.  expression
+     Correct Answer : 2
+     Your Answer : 
+QuestionID  :  12803         Subject Name  Enterprise Java
+Q32. Which of the following is not an implicit object ?
+     1.  date
+     2.  request
+     3.  out
+     4.  pagecontext
+     Correct Answer : 1
+     Your Answer : 
+QuestionID  :  12813         Subject Name  Enterprise Java
+Q33. Which of the following primitive data types does not have a default property editor
+     1.  boolean
+     2.  char
+     3.  int
+     4.  none of the above
+     Correct Answer : 4
+     Your Answer : 
+QuestionID  :  12816         Subject Name  Enterprise Java
+Q34. Beans use a ______ class to specify the icon to be displayed in the visual development environment
+     1.  BeanIcon
+     2.  BeanInfo
+     3.  BeanVisual
+     4.  BeanDisplay
+     Correct Answer : 2
+     Your Answer : 
+QuestionID  :  12829         Subject Name  Enterprise Java
+Q35. To maintain the connections when the beans is unloaded from the virtual machine is done by a mechanism called
+     1.  persistance
+     2.  resistance
+     3.  customization
+     4.  none of the above
+     Correct Answer : 1
+     Your Answer : 
+QuestionID  :  12830         Subject Name  Enterprise Java
+Q36. The ___________ class is used to store serialized objects
+     1.  Serializable
+     2.  ObjectOutputStream
+     3.  Serialised
+     4.  None of the above
+     Correct Answer : 2
+     Your Answer : 
+QuestionID  :  12833         Subject Name  Enterprise Java
+Q37. __________ is Called when a Web application is first ready to process requests (i.e. on Web server startup and when a context is added or reloaded). Requests will not be handled until this method returns 
+     1.  contextDestroyed 
+     2.  attributeRemoved 
+     3.  contextInitialized 
+     4.  sessionCreated 
+     Correct Answer : 3
+     Your Answer : 
+QuestionID  :  12835         Subject Name  Enterprise Java
+Q38. Which method in the HttpServIet class services the HTTP POST request?
+     1.  doPost(ServIetRequest, ServIetResponse)
+     2.  doPOST(ServletRequest, ServIetResponse) 
+     3.  servicePost(HttpServletRequest, HttpServIetResponse)
+     4.  doPost(HttpServIetRequest, HttpServIetRespcinse)
+     Correct Answer : 4
+     Your Answer : 
+QuestionID  :  12857         Subject Name  Enterprise Java
+Q39. Which of the following correctly represents the following JSP statement. 
+< %=x% >
+     1.  < jsp:expression=x/ >
+     2.  < jsp:declaration >x< /jsp:declaration >
+     3.  < jsp:statement >x< /jsp:statement >
+     4.  < jsp:expression >x< /jsp:expression >
+     Correct Answer : 4
+     Your Answer : 
+QuestionID  :  12860         Subject Name  Enterprise Java
+Q40. What gets printed when the following JSP code is invoked in a browser? 
+< %= if(Math.random() < 0.5) % > 
+hello 
+< %= } else { % > 
+hi 
+< %= } % >
+     1.  The browser will print either hello or hi based upon the return value of random.
+     2.  The string hello will always get printed.
+     3.  The string hi will always get printed.
+     4.  The JSP file will not compile.
+     Correct Answer : 4
+     Your Answer : 
+QuestionID  :  12884         Subject Name  Enterprise Java
+Q41. Assume that you need to write a JSP page that adds numbers from one to ten, and then print the output. 
+< % int sum = 0; 
+for(j = 0; j < 10; j++) { % > 
+// XXX --- Add j to sum 
+
+// YYY --- Display ths sum 
+Which statement when placed at the location XXX can be used to compute the sum.
+     1.  < % sum = sum + j % >
+     2.  < % sum = sum + j; % >
+     3.  < %= sum = sum + j % >
+     4.  < %= sum = sum + j; % >
+     Correct Answer : 2
+     Your Answer : 
+QuestionID  :  12904         Subject Name  Enterprise Java
+Q42. The deployment descriptor of a web application must have the name web.xml . In the same way the tag library descriptor file must be called taglib.xml
+     Correct Answer : F
+     Your Answer : 
+QuestionID  :  12914         Subject Name  Enterprise Java
+Q43. Which of these are legal return types of the doAfterBody method defined in a class that extends TagSupport class.
+     1.  SKIP_BODY 
+     2.  SKIP_PAGE
+     3.  SKIP_PAGE_AGAIN
+     4.  SKIP_BODY_AGAIN
+     Correct Answer : 1
+     Your Answer : 
+QuestionID  :  12915         Subject Name  Enterprise Java
+Q44. Which of these are legal return types of the doAfterBody method defined in a class that extends TagSupport class. 
+     1.  EVAL_PAGE 
+     2.  EVAL_BODY 
+     3.  EVAL_PAGE_AGAIN
+     4.  EVAL_BODY_AGAIN 
+     Correct Answer : 4
+     Your Answer : 
+QuestionID  :  12922         Subject Name  Enterprise Java
+Q45. The sendError method defined in the HttpServlet class is equivalent to invoking the setStatus method with the following parameter.
+     1.  SC_OK 
+     2.  SC_MOVED_TEMPORARILY 
+     3.  SC_NOT_FOUND 
+     4.  SC_INTERNAL_SERVER_ERROR 
+     Correct Answer : 3
+     Your Answer : 
+QuestionID  :  12930         Subject Name  Enterprise Java
+Q46. To send text outptut in a response, the following method of HttpServletResponse may be used to get the appropriate Writer/Stream object.
+     1.  getStream 
+     2.  getOutputStream 
+     3.  getBinaryStream 
+     4.  getWriter 
+     Correct Answer : 4
+     Your Answer : 
+QuestionID  :  12932         Subject Name  Enterprise Java
+Q47. Name the class that includes the getSession method that is used to get the HttpSession object.
+     1.  HttpServletRequest 
+     2.  HttpServletResponse 
+     3.  SessionContext 
+     4.  SessionConfig 
+     Correct Answer : 1
+     Your Answer : 
+QuestionID  :  12973         Subject Name  Enterprise Java
+Q48. < %@ page language ="java" session="false" isErrorPage="false" % > 
+Which of the following jsp implicit object will not be available to the jsp page
+     1.  out
+     2.  request
+     3.  application
+     4.  exception
+     Correct Answer : 4
+     Your Answer : 
+QuestionID  :  12976         Subject Name  Enterprise Java
+Q49. Consider an entity bean whose primary key is defined by two fields, courseID and 
+teacherlD, in a class named CoursePK. The key class is specified in the dtployment descriptor with the following code fragment: 
+< prim-key-class > CoursePK < /prim-key-class > 
+< primkey-field > courseID < /primkey-field > 
+< primkey-field > teacherlD < /primkey-field > 
+Which of the following are valid Statements about this code fragment 
+     1.  This is vaJid only for a BMP bean
+     2.  This is valid only for a CMP bean
+     3.  This is vaJid for both CMP and BMP beans
+     4.  This is an invalid specification of the primary key in the deployment descriptor
+     Correct Answer : 4
+     Your Answer : 
+QuestionID  :  12993         Subject Name  Enterprise Java
+Q50. How many ejbPostCreate() methods can a CMP bean class have
+     1.  Zero or more
+     2.  One or more
+     3.  One only
+     4.  Zero only
+     Correct Answer : 1
+     Your Answer : 
+QuestionID  :  13005         Subject Name  Enterprise Java
+Q51. The contents of tag handler class MyPage. are 
+package tags; 
+import javax.servlet.http.*; 
+import javax.servlet.jsp.*; 
+import javax.servlet.jsp.tagext.*; 
+import java.io.*; 
+public class MyPage extends BodyTagSupport 
+{ 
+int k=10; 
+public int doStartTag() throws JspException 
+{ 
+return EVAL_BODY_INCLUDE; 
+} 
+public int doAfterBody() throws JspException 
+{ 
+if(k < 13) 
+{ 
+k++; 
+return EVAL_BODY_TAG; 
+} 
+return SKIP_BODY; 
+} 
+public int doEndTag() throws JspException 
+{ 
+return EVAL_PAGE; 
+} 
+} 
+The contents of tag library descriptor mypage.tld are: 
+< taglib > 
+< tag > 
+< name >mypage< /name > 
+< tagclass >tags.MyPage< /tagclass > 
+< bodycontent >JSP< /bodycontent > 
+< /tag > 
+< /taglib > 
+The contents of jsp file are 
+< HTML > 
+< HEAD > 
+< %@ taglib uri="page.tld" prefix="abhishek"% > 
+< /head > 
+< abhishek:mypage > 
+< %="Hello"% > 
+< /abhishek:mypage > 
+< /html > 
+On executing jsp file guess Hello would be printed how many times
+     1.  Not even Once
+     2.  Once 
+     3.  Twice 
+     4.  Four 
+     Correct Answer : 4
+     Your Answer : 
+QuestionID  :  13011         Subject Name  Enterprise Java
+Q52. ___________ pattern enables improved network traffic and response time. Fewer remote calls are made and less data is passed back and forth
+     1.  Value Objects 
+     2.  Data Access Objects
+     3.  Facade 
+     4.  Business Delegate
+     Correct Answer : 1
+     Your Answer : 
+QuestionID  :  13016         Subject Name  Enterprise Java
+Q53. _____________ method Searches for the named attribute in page, request, session and application scope(s)
+     1.  getParent
+     2.  getAttributeNamesInScope 
+     3.  findAttribute
+     4.  findAllAttributes
+     Correct Answer : 3
+     Your Answer : 
+QuestionID  :  13019         Subject Name  Enterprise Java
+Q54. Which of the following statements are true about the method ejbFindByPrimaryKey("25") 
+     1.  It can be invoked only on a bean instance in the ready state
+     2.  It can be invoked only on a bean instance in the pooled state
+     3.  It can be invoked on a bean instance that is either in the ready state or in the pooled State 
+     4.  It can be invoked only on a bean instance that is representing the entity with the primary key 25 
+     Correct Answer : 2
+     Your Answer : 
+QuestionID  :  13025         Subject Name  Enterprise Java
+Q55. When an ejbCreate < method > method is invoked, what other methods must 
+the container invoke 
+     1.  ejbActivate()
+     2.  ejbStore()
+     3.  ejbFindByPrimaryKey()
+     4.  ejbPostCreate()
+     Correct Answer : 4
+     Your Answer : 
+QuestionID  :  13036         Subject Name  Enterprise Java
+Q56. Which of the following are true with respect to sendRedirect method of HttpServletResponse?
+     1.  Sets the Location Header
+     2.  Path can be only relative
+     3.  Must be called after response is committed else throws IllegalStateException
+     4.  None
+     Correct Answer : 1
+     Your Answer : 
+QuestionID  :  13050         Subject Name  Enterprise Java
+Q57. Which of the following methods can be invoked on the EntityContext from 
+inside the ejbActivate() method of an entity bean class 
+     1.  getPrimaryKey(),getEJBObject()
+     2.  getCallerPrincipal()
+     3.  getRollbackOnly()
+     4.  isCallerinRole()
+     Correct Answer : 1
+     Your Answer : 
+QuestionID  :  13278         Subject Name  Enterprise Java
+Q58. Which of the following method calls will ensure that a session will never be 
+expired by the servlet container 
+     1.  session.setTimeout(O)
+     2.  session.setTimeout(-1)
+     3.  session.setTimeout(Integer.MAX_VALUE)
+     4.  None of the above
+     Correct Answer : 4
+     Your Answer : 
+QuestionID  :  13289         Subject Name  Enterprise Java
+Q59. Which of the following are true about an enterprise bean according to the EJB 2.0 
+spec 
+     1.  A bean cannot use Java. net. Socket
+     2.  A bean instance variable cannot be declared static and final
+     3.  A bean cannot listen on a socket as a server
+     4.  none of the above
+     Correct Answer : 3
+     Your Answer : 
+QuestionID  :  13293         Subject Name  Enterprise Java
+Q60. Which of the following are true about the ejb-jar file
+     1.  The ejb-jar File is a contract between the application assembler and the system administrator
+     2.  The ejb-jar file is a contract between the application assembler and ihe deployer,bean provider and application assembler 
+     3.  all of the above
+     4.  none of the above
+     Correct Answer : 2
+     Your Answer : 
+QuestionID  :  13317         Subject Name  Enterprise Java
+Q61. Which of the following statements are true about locating or 
+using the home interface of a session bean
+     1.  Once acquired, the home interface can be used only once
+     2.  Each instance of a session bean has its own EJBHome object
+     3.  The InitialContext must be narrowed before it can be used to get the home interface
+     4.  None of the above
+     Correct Answer : 4
+     Your Answer : 
+QuestionID  :  13392         Subject Name  Enterprise Java
+Q62. For a session bean which ofthe following are the containers responsibilities
+     1.  Call ejbCreate ( )
+     2.  Implement javax. ejb.SessionBean
+     3.  Implement ejbRemove ( )
+     4.  Implement setSessionContext ()
+     Correct Answer : 1
+     Your Answer : 
+QuestionID  :  13418         Subject Name  Enterprise Java
+Q63. Which of the following statements are true about a business method implemented 
+in the session bean class and declared in rhe component interface
+     1.  If the method definition declares an application exception in the interface, it must do so in the class as well 
+     2.  You cannot have overloaded methods
+     3.  The method must not begin with ejb
+     4.  all of the above
+     Correct Answer : 3
+     Your Answer : 
+QuestionID  :  13429         Subject Name  Enterprise Java
+Q64. Which of the following exceptions are thrown if a bean instance makes a prohibited method call to its session context 
+     1.  java. lang. IllegalStateException
+     2.  java.rmi.RemoteException
+     3.  javax.ejb.illegalMethodCall
+     4.  javax. ejb.NoSuchMethodException
+     Correct Answer : 1
+     Your Answer : 
+QuestionID  :  13448         Subject Name  Enterprise Java
+Q65. Which of the following methods belong to the SessionContext interface, 
+directly or by inheritance 
+     1.  ejbCreate()
+     2.  ejbActivate()
+     3.  getRollbackOnly()
+     4.  None of the above
+     Correct Answer : 3
+     Your Answer : 
+QuestionID  :  13530         Subject Name  Enterprise Java
+Q66. The contents of copyright.html are as follows: 
+< html > 
+< h1 >These are contents of copyright.html< /h1 > 
+< /html > 
+
+The contents of test.jsp file are as follows: 
+1 < html > 
+2< title >My JSP File< /title > 
+3 < % 
+4 String file="copyright.html"; 
+5 % > 
+6 < %@ include file="< %=file% >" % > 
+7 < jsp:include page="< %=file% >" / > 
+8 < /html > 
+Select the correct answer
+     1.  It compiles successfully displaying the contents of copyright.html in both cases 
+     2.  It gives error at line 6 as include directive cannot take values at runtime
+     3.  It gives error at both line 6 and line 7 as both include and jsp:include cannot take values at runtime 
+     4.  It prints nothing 
+     Correct Answer : 2
+     Your Answer : 
+QuestionID  :  13536         Subject Name  Enterprise Java
+Q67. getAuthType() method returns the name of the authenticating scheme used to protect the servlet.
+     Correct Answer : T
+     Your Answer : 
+QuestionID  :  13795         Subject Name  Enterprise Java
+Q68. Which of the following actions can you achieve by invoking an appropriate 
+method on the EntityContext from inside the ejbStore() method of an entity 
+bean class 
+
+1. Get the primary key 
+2. Get security information about the client 
+3. Mark a transaction for rollback 
+4. Call another beans method 
+5. Access the JNDI environment of the bean
+     1.  1,2
+     2.  1,2,3
+     3.  1,2,3,4
+     4.  1,2,3,4,5
+     Correct Answer : 4
+     Your Answer : 
+QuestionID  :  13797         Subject Name  Enterprise Java
+Q69. Which of the following statements are true about an entity bean that has a bidirectional 
+container-managed relationship with another bean 
+     1.  The get method return type may be java.util.List
+     2.  The return type of the get method for its CMR field must be RMI-IIOP compatible 
+     3.  The bean must have a local component interface
+     4.  The bean must have a remote component interface
+     Correct Answer : 3
+     Your Answer : 
+QuestionID  :  15275         Subject Name  Enterprise Java
+Q70. Which of the following transaction management properties defines that either all changes made by a transaction to a database are successfully updated, else all changes are rolled back?
+     1.  Atomicity
+     2.  Consistency
+     3.  Isolation
+     4.  Durability
+     Correct Answer : 1
+     Your Answer : 
+QuestionID  :  15276         Subject Name  Enterprise Java
+Q71. Which interface is extended by the EJBHome interface?
+     1.  RemoteHome
+     2.  Remote
+     3.  EJBObject
+     4.  HomeObject
+     Correct Answer : 2
+     Your Answer : 
+QuestionID  :  15277         Subject Name  Enterprise Java
+Q72. The DuplicateKeyException is a subtype of which exception?
+     1.  RemoteException
+     2.  EJBException
+     3.  CreateException
+     4.  FinderException
+     Correct Answer : 3
+     Your Answer : 
+QuestionID  :  15286         Subject Name  Enterprise Java
+Q73. What type of file contains a deployment descriptor for an enterprise bean?
+     1.  HTML file
+     2.  JSP file
+     3.  XML file
+     4.  Java file
+     Correct Answer : 3
+     Your Answer : 
+QuestionID  :  15287         Subject Name  Enterprise Java
+Q74. Our multi–tier application has been deployed in a production environment and has been running and performing without incident. However, recently the volume has increased by three times normal traffic due to a very successful sales promotion. To cope with 
+     1.  Dividing requests evenly amongst all back end servers
+     2.  The proxy sits behind the backend servers monitoring the performance of each one. When it notices one is being used too much it will automatically forward requests to a different server.
+     3.  Dividing requests amongst all back end servers depending on the amount of spare CPU time each server has available.
+     4.  A technique used to target certain requests to certain backend servers, for example, all Servlet requests from one server and all static HTML from another server.
+     Correct Answer : 1
+     Your Answer : 
+QuestionID  :  15302         Subject Name  Enterprise Java
+Q75. To author a Session bean which of the following classes are needed?
+     1.  A Home interface, A Remote Interface, a class that implements Enterprisebean interface and a PrimaryKey class.
+     2.  A Home interface, A Remote Interface and a class that implements the SessionBean interface.
+     3.  A Remote Interface and a class that implements the SessionBean interface.
+     4.  A Home interface, A Remote Interface and a class that implements the EnterpriseBean interface.
+     Correct Answer : 2
+     Your Answer : 
+QuestionID  :  15303         Subject Name  Enterprise Java
+Q76. What design pattern is similar to the Publish/Subscribe messaging model?
+     1.  Publisher pattern.
+     2.  Flyweight pattern.
+     3.  Observer pattern.
+     4.  Chain of Responsibility pattern.
+     Correct Answer : 3
+     Your Answer : 
+QuestionID  :  15304         Subject Name  Enterprise Java
+Q77. What design pattern is similar to the Publish/Subscribe messaging model?
+     1.  Observer pattern.
+     2.  Publisher pattern.
+     3.  Subscribe pattern
+     4.  Chain of Responsibility pattern.
+     Correct Answer : 1
+     Your Answer : 
+QuestionID  :  15309         Subject Name  Enterprise Java
+Q78. Does a 3–Tier architecture have the potential to introduce any new problems?
+     1.  Fat Clients
+     2.  Thin Clients
+     3.  Poor scalability
+     4.  Poor manageability
+     Correct Answer : 4
+     Your Answer : 
+QuestionID  :  15660         Subject Name  Enterprise Java
+Q79. Which of the following statements is false regarding the error returned by the driver manager return `Data source name not found and no default driver specified Vendor: 0`.
+     1.  This type of error occurs during an attempt to connect to a database with the bridge.
+     2.  The error is coming from the ODBC driver manager.
+     3.  The problem is due to the native libraries not present.
+     4.  The error is due to the fact that an ODBC DSN (data source name) needs to be configured on the client machine
+     Correct Answer : 4
+     Your Answer : 
+QuestionID  :  15662         Subject Name  Enterprise Java
+Q80. JDBC-ODBC Bridge support multiple concurrent open statements per connection
+     Correct Answer : T
+     Your Answer : 
+QuestionID  :  15670         Subject Name  Enterprise Java
+Q81. Which method is static synchronized in JDBC API _________
+     1.  getConnection()
+     2.  registerDriver()
+     3.  getDataBaseProductName()
+     4.  All of the above
+     Correct Answer : 1
+     Your Answer : 
+QuestionID  :  15671         Subject Name  Enterprise Java
+Q82. Which of the following is not an isolation level in the JDBC.
+     1.  TRANSACTION_READ_UNCOMMITTED
+     2.  TRANSACTION_READ_ COMMITTED
+     3.  TRANSACTION_SERIALIZABLE
+     4.  TRANSACTION_REPEATABLE_WRITE
+     Correct Answer : 4
+     Your Answer : 
+QuestionID  :  15672         Subject Name  Enterprise Java
+Q83. Which isolation level prevents dirty read in JDBC, connection class.
+     1.  TRANSACTION_READ_UNCOMMITTED
+     2.  TRANSACTION_READ_ COMMITTED
+     3.  TRANSACTION_SERIALIZABLE
+     4.  TRANSACTION_REPEATABLE_READ
+     Correct Answer : 2
+     Your Answer : 
+QuestionID  :  15804         Subject Name  Enterprise Java
+Q84. Which of the following statement is true? 
+     1.  HttpServletResponse provides a method to send a redirect response to the client.
+     2.  HttpSession provides a method to unbind all the objects bounded to it, without ending the session. 
+     3.  HttpServletContext provides a method to return a RequestDispatcher object for a resource located in a particular path.
+     4.  None
+     Correct Answer : 1
+     Your Answer : 
+QuestionID  :  15813         Subject Name  Enterprise Java
+Q85. When developing an enterprise bean as a JAX-RPC service endpoint interface for a Web service, you must adhere to the following rule
+     1.  The bean must not extend java.rmi.Remote nor should its methods throw java.rmi.RemoteException 
+     2.   The beans methods must use remote reference types 
+     3.  Deploy the bean using a special Web services deployment descriptor, webservices.xml. 
+     4.  None of the above. 
+     Correct Answer : 3
+     Your Answer : 
+QuestionID  :  15819         Subject Name  Enterprise Java
+Q86. Name the class that includes the getSession method that is used to get the HttpSession object
+     1.  HttpServletRequest
+     2.  HttpServletResponse
+     3.  SessionContext
+     4.  SessionConfig
+     Correct Answer : 1
+     Your Answer : 
+QuestionID  :  15828         Subject Name  Enterprise Java
+Q87. What alternatives exist to embedding Java code directly within the HTML markup of your JSP page?
+     1.  Moving the code into your session manager. 
+     2.  Moving the code into scriptlets. 
+     3.  Moving the code into JavaBeans and servlets. 
+     4.  Moving the code into a transaction manager.
+     Correct Answer : 2
+     Your Answer : 
+QuestionID  :  15847         Subject Name  Enterprise Java
+Q88. If you use container managed transaction demarcation you can set a message driven bean to participate in a transaction. To ensure that message delivery from the message destination to the message driven bean is part of the subsequent transactional work, set the message driven bean`s transaction attribute (in the deployment descriptor) to 
+     1.  NotSupported 
+     2.  Mandatory 
+     3.  Required 
+     4.  Supports 
+     Correct Answer : 2
+     Your Answer : 
+QuestionID  :  15865         Subject Name  Enterprise Java
+Q89. Which character is used to represent an input parameter in a CallableStatement? 
+     1.  %
+     2.  *
+     3.  ?
+     4.  #
+     Correct Answer : 3
+     Your Answer : 
+QuestionID  :  15868         Subject Name  Enterprise Java
+Q90. What distinguishes a bean-managed persistent (BMP) enterprise bean from a container-managed persistent (CMP) enterprise bean
+     1.  A BMP bean must implement the ejbLoad() and ejbStore() methods 
+     2.  A BMP bean can implement persistence to custom datastores such as legacy systems 
+     3.  A BMP bean is responsible for managing its own persistence to a persistent datastore 
+     4.  All of the above 
+     Correct Answer : 3
+     Your Answer : 
+QuestionID  :  15872         Subject Name  Enterprise Java
+Q91. What line of code below might be combined in the same JSP page with a validation guard (for example, ), in order to create an alternate flow of control for scenarios in which exceptions arise. The validationGaurd method might throw an exception, which should cause the flow of control to continue in another user-defined page (assume JSP 1.0).
+     1.  < jsp:error page="errorPage.jsp" guard="true" /> 
+     2.  < %@ page language="java" buffer="8k" %> 
+     3.  < jsp:useBean id="bean" class="examples.Bean" scope="request" />
+     4.  < %@ page language="java" errorPage="errorPage.jsp" buffer="8k" %> 
+     Correct Answer : 4
+     Your Answer : 
+QuestionID  :  15875         Subject Name  Enterprise Java
+Q92. Which of the following can not be used as the scope when using a JavaBean with JSP
+     1.  application
+     2.  session
+     3.  request
+     4.  response 
+     Correct Answer : 4
+     Your Answer : 
+QuestionID  :  15877         Subject Name  Enterprise Java
+Q93. What is the key difference between using a < jsp:forward > and HttpServletResponse.sendRedirect()
+     1.  forward executes on the client while sendRedirect() executes on the server
+     2.  forward executes on the server while sendRedirect() executes on the client
+     3.  The two methods perform identically
+     4.  none of the above
+     Correct Answer : 3
+     Your Answer : 
+QuestionID  :  15881         Subject Name  Enterprise Java
+Q94. If Driver returns JdbcComplient() as false then
+     1.  Driver cannot be used for Java.
+     2.  It may give erroneous results
+     3.  It will have partial implementation of Jdbc API but can be used.
+     4.  It will have bugs
+     Correct Answer : 3
+     Your Answer : 
+QuestionID  :  15886         Subject Name  Enterprise Java
+Q95. If servlet needs to handle all requests like get, post etc, .......service method should be used init method
+     1.  Is called Only once in the life cycle of servlet
+     2.  Gets called per request.
+     3.  Doesn’t get called if one servlet is calling other servlet.
+     4.  Is used for one time initialization of class level variables.
+     Correct Answer : 1
+     Your Answer : 
+QuestionID  :  15891         Subject Name  Enterprise Java
+Q96. Which javax.servlet class can store attributes that are available to all Servlets in the application?
+     1.  Servlet
+     2.  ServletConfig
+     3.  ServletContext
+     4.  Servlet Request
+     Correct Answer : 3
+     Your Answer : 
+QuestionID  :  15915         Subject Name  Enterprise Java
+Q97. Which page directive attribute allows you to take care of possible thread conflicts?
+     1.  session
+     2.  extends
+     3.  buffer
+     4.  IsThreadSafe
+     Correct Answer : 4
+     Your Answer : 
+QuestionID  :  15917         Subject Name  Enterprise Java
+Q98. Which page directive attribute allows the specification of another type of JSP page output besides HTML?
+     1.  buffer
+     2.  autoFlush
+     3.  info
+     4.  contentType
+     Correct Answer : 4
+     Your Answer : 
+QuestionID  :  15922         Subject Name  Enterprise Java
+Q99. All of the following are techniques of session tracking except?
+     1.  Hidden fields
+     2.  The HTTP session API
+     3.  Servlets
+     4.  Cookies
+     Correct Answer : 3
+     Your Answer : 
+QuestionID  :  15957         Subject Name  Enterprise Java
+Q100. The company you are working at currently doesnt offer the facility 
+for customers to buy box springs bundled with mattresses. Luckily, 
+they have just struck a deal with another company. The list of box 
+springs they offer is maintained in a database that runs on one of 
+the box springs companies servers.You need to connect to this 
+database. The database server does have an ODBC driver installed on 
+it. How do you connect to the database? 
+     1.  It is not possible to connect without the JDBC driver.
+     2.  Use solution other than Java.
+     3.  Send the database requests as JMS method calls.
+     4.  Use the JDBC-ODBC bridge driver.
+     Correct Answer : 4
+     Your Answer : 
+
+Hi dac78, You have scored : 0 
+

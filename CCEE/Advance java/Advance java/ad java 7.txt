@@ -1,0 +1,707 @@
+Q1. Native API partly Java Driver is
+     1.  Type 1 driver
+     2.  Type 2 driver
+     3.  Type 2 driver
+     4.  Type 4 driver
+     Correct Answer : 2
+Q2. __________objects contains acall to the stored procedure 
+     1.  Callable Statement
+     2.  Prepared Statement
+     3.  Statement
+     4.  Dynamic Statement
+     Correct Answer : 1
+Q3. < error-page > 
+< error-code >404 
+< location >/not_found.html 
+
+The above entry in the deployment desciptor will do what ? 
+
+
+     1.  Route any request to your web application for a page or servlet that cannot be found to not_found.html
+     2.  Route any exception thrown in a servlet to not_found.html
+     3.  Route any 404 requests to not_found.html
+     4.  Route any ServletExceptions with the code 404 thrown from your servletExceptions with the code 404 thrown from servlet to not_found.html
+     Correct Answer : 4
+Q4. What do enterprise beans use to communicate with the EJB container to get runtime contxt information?
+     1.  The javax.ejb.EJBContext provided by the container
+     2.  A JNDI ENC context
+     3.  A javax.ejb.Home object provided by the container
+     4.  A javax.ejb.EJBMetaData object provided by the container
+     Correct Answer : 1
+Q5. A Web Application is located in a directory named "school".Its 
+deployment descriptor will be located in which of the following? 
+
+
+     1.  school 
+     2.  school/WEB-INF
+     3.  school/META-INF
+     4.  WEB-INF/school
+     Correct Answer : 4
+Q6. The contents of the bean class are as follows 
+package mybean ; 
+public class trybean 
+{ 
+private string name ; 
+private int age ; 
+public void setName ( string name ) 
+{ 
+this.name=name ; 
+} 
+public string getName () 
+{ 
+return name ; 
+} 
+public void setAge() 
+{ 
+this . age=age ; 
+} 
+public int getAge() 
+{ 
+return age ; 
+} 
+} 
+
+The content of test . jsp file are as follows 
+< % @ page language = " java " import = " mybean . * " % > 
+< jsp : usebean id = " test class = mybean . trybean " > 
+< HTML > 
+The name is < jsp : getProperty name = " test " property= " name " / > 
+The age is < jsp : getProperty name = " test " property = " age " / > 
+< / HTML > 
+If a user types in http://nm76:7001/test.jsp?name=abhishek&age=24 the output is
+     1.  Gives the compilation error
+     2.  The Name is Abhishek
+     3.  The Name is Abhishek The age is 24
+     4.  The Name is null The age is zero
+     Correct Answer : 4
+Q7. What executes EJB components?
+     1.  A web server
+     2.  An application server
+     3.  An EJB container
+     4.  A database server
+     Correct Answer : 3
+Q8. What is the difference between RequestDispatcher and sendRedirect? 
+1.RequestDispatcher:Server-side redirect with request and response objects. 
+2.sendRedirect:Client-side redirect with new request and response objects. 
+3.RequestDispatcher:Client-side redirect with request and response objects. 
+4.sendRedirect:Server-side redirect with new request and response objects. 
+5.RequestDispatcher:Server-side redirect with new request and response objects. 
+6.sendRedirect:Client-side redirect with request and response objects. 
+     1.  only 1
+     2.  only 1 and 2
+     3.  only 3
+     4.  only 3 and 4
+     Correct Answer : 2
+Q9. A ResultSet can be reliably returned from a method that creates a Statement and executes a query?
+     Correct Answer : False
+Q10. How Many Implicit Object In JSP?
+     1.  6
+     2.  7
+     3.  5
+     4.  None Of Above
+     Correct Answer : 2
+Q11. What is the key difference between using a < jsp:forward > and HttpServletResponse.sendRedirect()?
+     1.  forward executes on the client while sendRedirect() executes on the server
+     2.  forward executes on the server while sendRedirect() executes on the client
+     3.  The two methods perform identically.
+     4.  none
+     Correct Answer : 2
+Q12. Interface "connection" helps to manage connection between java & database
+     Correct Answer : True
+Q13. degree of locking is more in phantom read
+     Correct Answer : True
+Q14. An enterprise beans allowed to use Thread.sleep()
+     Correct Answer : False
+Q15. Which of the following are false 
+i.custom tags are user defined 
+ii.custom tags encapsulating comlex behaviour into simple and accessible form 
+iii.custom tags can manipulate jsp content 
+iv.custom tags usaually defined in 1 servlet and used in other jsp page 
+v.custom tags are available in jsp 1.0 and onwords only 
+     1.  i,ii and iv
+     2.  iv and v
+     3.  iv only
+     4.  i,ii,iii
+     Correct Answer : 2
+Q16. The javabeans component architecture is comprised of the following:
+     1.  beans
+     2.  beans,builders
+     3.  bridges
+     4.  all of the above
+     Correct Answer : 4
+Q17. The utility that is used for effective implementation of BeanInfo class is
+     1.  java.beans.SimpleBeanInfo
+     2.  Java.beans.*
+     3.  Java.beans.Beaninfo
+     4.  None of the above
+     Correct Answer : 1
+Q18. The different types of properties in Beans are
+     1.  Index properties, bound properties ,constrained properties
+     2.  Index ,bound ,constrained ,read only properties
+     3.  Index ,bound,constrained, read only ,private properties
+     4.  None of the above
+     Correct Answer : 3
+Q19. Introspection uses ________ to obtain information about a bean.
+     1.  Serialization
+     2.  Reflection
+     3.  Properties
+     4.  None of the above
+     Correct Answer : 2
+Q20. To determine the behaviour of the beans in an application , we make use of the
+     1.  Java.beans.SimpleBeanInfo
+     2.  Java.beans.Introspector
+     3.  Java.awt.*
+     4.  None of the above
+     Correct Answer : 2
+Q21. The init( ) method takes ___________ object as a parameter.
+     1.  HttpServleRequest
+     2.  HttpServleResponse
+     3.  ServletConfig
+     4.  ServletResponse
+     Correct Answer : 3
+Q22. the HttpServlet class is extended from
+     1.  GenericServlet class
+     2.  Servlet class
+     3.  ServletConfig Interface
+     4.  None of the above
+     Correct Answer : 1
+Q23. Compilation error in jsp files results in
+     1.  translation time errors
+     2.  runtime errors
+     3.  compilation errors
+     4.  None of the above
+     Correct Answer : 1
+Q24. The ___________ interface is the base interface for objects that create or interact with a registry server
+     1.  Remote
+     2.  UnicastRemoteObject
+     3.  Registry
+     4.  Object
+     Correct Answer : 3
+Q25. The _________ action is used to permanently transfer control from a JSP page to another location on the local server
+     1.  < jsp:include >
+     2.  < jsp:param >
+     3.  < jsp:plugin >
+     4.  < jsp:forward >
+     Correct Answer : 1
+Q26. The default size of the output buffer is ____________
+     1.  16K
+     2.  8K
+     3.  32K
+     4.  None of the above
+     Correct Answer : 2
+Q27. Which of the following returns the time at which the event occurred
+     1.  public long getWhen()
+     2.  public long gettime()
+     3.  public long getinstance()
+     4.  none of the above
+     Correct Answer : 1
+Q28. The entity bean differs from Session bean in
+     1.  persistence
+     2.  shared accesss
+     3.  primary key
+     4.  all the above
+     Correct Answer : 4
+Q29. The ________ method is called once an object is no longer referenced
+     1.  rereferenced
+     2.  notReferenced
+     3.  unreferenced
+     4.  dereferenced
+     Correct Answer : 3
+Q30. An Enterprise JavaBeans can be deployed in _______
+     1.  J2EE server
+     2.  Weblogic
+     3.  Web sphere
+     4.  All of the above
+     Correct Answer : 4
+Q31. The J2EE server can be configured to talk to any database.
+     Correct Answer : True
+Q32. __________ is Called when a Web application is first ready to process requests (i.e. on Web server startup and when a context is added or reloaded). Requests will not be handled until this method returns 
+     1.  contextDestroyed 
+     2.  attributeRemoved 
+     3.  contextInitialized 
+     4.  sessionCreated 
+     Correct Answer : 3
+Q33. Identify the correct statements 
+     1.  < error-page > < exception-type >< error-code >404< /error-code >< /exception-type > < location >/404.html< /location > 
+     2.  < error-page > < exception-type >javax.servlet.ServletException< /exception-type > < /error-page > 
+     3.  < error-page > < error-code >404< /error-code > < location >404.html< /location > < /error-page > 
+     4.  None of these
+     Correct Answer : 4
+Q34. which of the following lines would initialize the out variable for sending a Microsoft word file to the browser
+     1.  PrintWriter out=response.getServletOutput()
+     2.  PrintWriter out=response.getPrintWriter()
+     3.  PrintWriter out=response.getWriter()
+     4.  OutputStream o=response.getOutputStream()
+     Correct Answer : 4
+Q35. Question for Java Beans. 
+The contents of beans class are as follows: - 
+
+package projsp; 
+public class trying 
+{ 
+private String name; 
+private int age; 
+public void setName(String n) 
+{ 
+name=n; 
+} 
+public void setAge(int a) 
+{ 
+age=a; 
+} 
+
+public int getAge() 
+{ 
+return age; 
+} 
+
+public String getName() 
+{ 
+return name; 
+} 
+} 
+
+The contents of test.jsp file are as follows: 
+< %@ page language="java" import="projsp.*" % > 
+< jsp:useBean id="test" class="projsp.trying" / > 
+< html > 
+The Name is < getProperty name="test" property="name" / > 
+The Age is < jsp:getProperty name="test" property="age" / > 
+< /html > 
+
+If a user types in http://servername:8080/test.jsp?name=Anand&age=22 the out put is 
+     1.  The Name is Anand The Age is 22 
+     2.  The Name is Null The Age is 0 
+     3.  It gives a compilation error as the properties are not set prior to retrieving them 
+     4.  The Name is null The Age is null 
+     Correct Answer : 4
+Q36. Which of the following methods would you use to retrieve header values from request
+     1.  getHeaders()
+     2.  getHeader()
+     3.  getServletHeaders()
+     4.  getServletHeader()
+     Correct Answer : 1
+Q37. Which of the following is legal JSP syntax to print the value of i.
+     1.  < %int i = 1;% > < %= i; % > 
+     2.  < %int i = 1; i; % > 
+     3.  < %int i = 1;% > < %= i % > 
+     4.  < %int i = 1% > < %= i; % >
+     Correct Answer : 3
+Q38. What gets printed when the following JSP code is invoked in a browser? 
+< %= if(Math.random() < 0.5) % > 
+hello 
+< %= } else { % > 
+hi 
+< %= } % >
+     1.  The browser will print either hello or hi based upon the return value of random.
+     2.  The string hello will always get printed.
+     3.  The string hi will always get printed.
+     4.  The JSP file will not compile.
+     Correct Answer : 4
+Q39. A bean with a property color is loaded using the following statement 
+< jsp:usebean id="fruit" class="Fruit"/ > 
+Which of the following statements may be used to set the of color property of the bean.
+     1.  < jsp:setValue name="fruit" property="color" value="white"/ >
+     2.  < jsp:setProperty name="fruit" property="color" value="white" >
+     3.  < jsp:setProperty name="fruit" property="color" value="white"/ >
+     4.  < jsp:setProperty id="fruit" property="color" value="white" >
+     Correct Answer : 3
+Q40. A bean with a property color is loaded using the following statement 
+< jsp:usebean id="fruit" class="Fruit"/ > 
+Which of the following statements may be used to set the of color property of the bean.
+     1.  < jsp:setColor id="fruit" property="color" value="white"/ >
+     2.  < jsp:setProperty name="fruit" property="color" value="white" >
+     3.  < jsp:setProperty id="fruit" property="color" value="white" >
+     4.  < jsp:setProperty name="fruit" property="color" value="white"/ >
+     Correct Answer : 4
+Q41. Which of the following lines would you use to include the output of Data- 
+Servlett into any other serviet 
+     1.  RequestDispatcher rd=request. getRequestDispatcher( "/Bervlet/DataServlet"); rd.include(request, response) 
+     2.  RequestDispatcher rd = request .getRequest:Dispatcher( "/servlet/DataSel•vlet"); rd.include(response) 
+     3.  RequestDispatcher rd = request.geCRequestDispatcher(); rd.inelude("/servIet/DataServIet",reguest,response);
+     4.  RequestDispatcher rd = request.getRequestDispatcher(); rd. include ("/servlet/Dataservlet" ,response) 
+     Correct Answer : 1
+Q42. A JSP page uses the java.util.ArrayList class many times. Instead of referring the class by its complete package name each time, we want to just use ArrayList. Which attribute of page directive must be specified to achieve this. 
+     1.  extends 
+     2.  import
+     3.  package
+     4.  classpath 
+     Correct Answer : 2
+Q43. Which of the elements defined within the taglib element of taglib descriptor file are required.
+     1.  tlib-version
+     2.  uri
+     3.  display-name
+     4.  None
+     Correct Answer : 1
+Q44. Which of the elements defined within the taglib element of taglib descriptor file are required.
+     1.  description
+     2.  validator
+     3.  tag
+     4.  name
+     Correct Answer : 3
+Q45. Name the element within the tag element that defines the tag class that implements the functionality of tag.
+     1.  tag
+     2.  tag-class
+     3.  tag-name
+     4.  tag-uri
+     Correct Answer : 2
+Q46. Which of these are legal return types of the doAfterBody method defined in a class that extends TagSupport class.
+     1.  SKIP_BODY 
+     2.  SKIP_PAGE
+     3.  SKIP_PAGE_AGAIN
+     4.  SKIP_BODY_AGAIN
+     Correct Answer : 1
+Q47. Which of the following are illegal names for the business methods defined in an 
+entity bean home interface 
+1. findAllCustomers() 
+2. removeTheCustomers() 
+3. createCustomer() 
+4. created() 
+5. retrieveCustData()
+     1.  1 and 2
+     2.  1 2 3 and 4
+     3.  1,2,3,4,5
+     4.  1,2,3
+     Correct Answer : 2
+Q48. How many create methods can you declare in the entity bean home interface
+     1.  One or more
+     2.  Zero or more
+     3.  Exactly one
+     4.  Zero
+     Correct Answer : 2
+Q49. The Default value for body-content element of tag library descriptor is
+     1.  empty
+     2.  JSP
+     3.  tagdependent
+     4.  none of these
+     Correct Answer : 2
+Q50. ___________ pattern enables improved network traffic and response time. Fewer remote calls are made and less data is passed back and forth
+     1.  Value Objects 
+     2.  Data Access Objects
+     3.  Facade 
+     4.  Business Delegate
+     Correct Answer : 1
+Q51. < servlet > 
+< servlet-name >myServlet< /servlet-name > 
+< servlet-class >com.servlet.myservlet< /servlet-class > 
+< /servlet > 
+< servlet-mapping > 
+< servlet-name > mySrvlet< /servlet-name > 
+< url-pattern >/foo/bar/*< /url-pattern > 
+< /servlet-mapping > 
+Works for which of the following
+     1.  http://nm76:8080/foo/bar/index.html
+     2.  http:// nm76:8080/foo/index.jsp
+     3.  http:// nm76:8080/foo/myservlet
+     4.  None
+     Correct Answer : 1
+Q52. Which method is used to retrieve an initialiiation parameter from a servlet 
+Context
+     1.  Object getParameter(int index)
+     2.  Object getinitParameter (String name)
+     3.  String getParameter (String name)
+     4.  String getinitParameter (String name)
+     Correct Answer : 4
+Q53. Which of the following Files go into the ejb-jar file delivered by the bean provider
+     1.  The beans dass files
+     2.  The EJBObject class generated by the container 
+     3.  The deployment descriptor file ejb.xml
+     4.  none of the above
+     Correct Answer : 1
+Q54. Which of the following are true about the ejb-jar file
+     1.  The ejb-jar File is a contract between the application assembler and the system administrator
+     2.  The ejb-jar file is a contract between the application assembler and ihe deployer,bean provider and application assembler 
+     3.  all of the above
+     4.  none of the above
+     Correct Answer : 2
+Q55. Suppose Lottery is a reference to the component interface of a stateless session 
+bean named LotteryBean. Which of the following are valid methods that a bean 
+provider may put in the home interface of LotteryBean 
+     1.  create ( )
+     2.  create (String id)
+     3.  createSuperLotto( int number)
+     4.  CreateMiniLotto()
+     Correct Answer : 1
+Q56. Which of the following are the bean providers responsibility in the case of a session bean 
+     1.  To declare the no-argument create ( ) method in the home interface of a stateless session bean
+     2.  To declare the no-argument remove ( ) method in the home interface
+     3.  To implement the methods of the EJBObject interface
+     4.  None of the above
+     Correct Answer : 1
+Q57. Which of the following statements are true about a Stateless session bean
+     1.  An ejbRemove ( ) call from the container removes the bean instance and puts it out for the garbage collector
+     2.  An ejbCreate call is made by the container only when a client invokes a create method
+     3.  You can get the security information about a client from inside the ejbCreate ( ) method
+     4.  The container will call the setSessionContext() method only once
+     Correct Answer : 4
+Q58. Which of the following statements are correct about a session bean whose class 
+contains the following method? public void ejbCreate (String id)
+     1.  It is a Stateless session bean
+     2.  . The home interface of the bean has the method create (String id) declared in it
+     3.  The component interface ofthe bean has the method ejbCreate (String id) declared in it 
+     4.  None of the above
+     Correct Answer : 2
+Q59. Which of the following exceptions are thrown if a bean instance makes a prohibited method call to its session context 
+     1.  java. lang. IllegalStateException
+     2.  java.rmi.RemoteException
+     3.  javax.ejb.illegalMethodCall
+     4.  javax. ejb.NoSuchMethodException
+     Correct Answer : 1
+Q60. Which of the following methods can be invoked by the container on the stateless 
+session bean 
+     1.  remove ( )
+     2.  ejbRemove()
+     3.  createDiscount()
+     4.  None of the above
+     Correct Answer : 2
+Q61. Which of the following methods belong to the SessionBean interface
+     1.  ejbCreate()
+     2.  ejbActivate()
+     3.  getRollbackOnly()
+     4.  None of the above
+     Correct Answer : 2
+Q62. Which of the following are true with respect to sendRedirect method of HttpServletResponse?
+     1.  Sets the Location Header 
+     2.  Path can be only relative
+     3.  Must be called after response is committed else throws IllegalStateException
+     4.  None.
+     Correct Answer : 1
+Q63. Which of the following statements are true about the lifecycle of a session bean
+     1.  0n\y a stateful session bean, and not a stateless session bean, in a transaction can be passivated 
+     2.  The client cannot invoke a create()or remove()call on a stateless session bean
+     3.  Two clients may end up using the same stateless session bean instance one after the other and Only a stateful session bean can be activated or passivated
+     4.  The container will invoke an ejbReinove ( ) call on a stateful session bean only in response to a remove() call from the client
+     Correct Answer : 3
+Q64. getInitParameterNames method returns names of the context`s initialization parameters as Enumeration of String objects
+     Correct Answer : True
+Q65. The ServletContext interface provides direct access to the hierarchy of static content documents that are part of the web application, including HTML, GIF and JPEG files through following methods
+     1.  getSource 
+     2.  getResourceStream 
+     3.  getResourceAsStream
+     4.  None
+     Correct Answer : 3
+Q66. < %@ page language="java" % > 
+The Following are the contents of test.jsp 
+1 < html > 
+2 < head >< title >A Comment Test< /title >< /head > 
+3 < body > 
+4 < h2 >A Test of Comments< /h2 > 
+5 < !-- This is Html Hidden Comment -- > 
+6 < %-- This is JSP Hidden Comment --% > 
+7 < /body > 
+8 < /html > 
+On executing test.jsp guess the correct output
+     1.  Line 5 is inserted in response but Line 6 is not inserted in response 
+     2.  Line 5 and Line 6 are inserted in response
+     3.  Both Line 5 and Line 6 are not inserted in response
+     4.  Line 5 is not inserted in response but Line 5 is inserted in response
+     Correct Answer : 1
+Q67. Which of the following statements are true about the entity beans remote home 
+interface 
+     1.  Both the create () and remove() methods are declared in the interface by the bean developer
+     2.  Both the create ( ) and remove ( ) methods are inherited From javax.ejb.EJBHome
+     3.  The create ( ) method is declared by the bean developed and the remove ( ) methods are inherited from j avax.ejb.EJBHome 
+     4.  The bean provider must provide the create() method
+     Correct Answer : 3
+Q68. I have the following deployed in my web.xml file. 
+< session-config > 
+< session-timeout >30< /session-timeout > 
+< /session-config > 
+Then I perform setMaxInactiveInterval(2400) for my session object. 
+The First one denotes 30 minutes and second one denoted 40 minutes. 
+After how long would session expire.
+     1.  30 minutes 
+     2.  40 minutes 
+     3.  gives IllegalArguementException 
+     4.  Cannot tell
+     Correct Answer : 2
+Q69. Given Jsp tag. 
+< %@ include file="test.jsp" % > 
+The equivalent XML tag is:
+     1.  < jsp:include page="test.jsp" / >
+     2.  < jsp:include file="test.jsp" / >
+     3.  < jsp:directive.include file="test.jsp" / >
+     4.  < jsp:directive.include page="test.jsp" / >
+     Correct Answer : 3
+Q70. Which of the following are the responsibilities of a bean provider for an entity 
+bean using container-managed persistence and container-managed relationships
+     1.  The bean provider must deFine the CMR fields in the deployment descriptor. and The bean provider must declare the get and set methods in the bean class
+     2.  The bean provider must implement the get and set methods in the bean class
+     3.  The bean provider must declare the CMR Fields as variables in the bean class
+     4.  None of the above
+     Correct Answer : 1
+Q71. ___________ request indicates that client wants to see only the headers of the response, to determine the document size, modification time, or general availability
+     1.  PUT 
+     2.  GET 
+     3.  TRACE 
+     4.  HEAD 
+     Correct Answer : 4
+Q72. Which class is specifically used by a client to look up the home object of an enterprise bean?
+     1.  InitialContext
+     2.  JNDI
+     3.  EJBContext
+     4.  HomeContext
+     Correct Answer : 1
+Q73. The rmic compiler runs on which of the following files to produce the stub and skeleton classes?
+     1.  On the remote interface class file
+     2.  On the remote service implementation class file
+     3.  On the remote service implementation java file
+     4.  On the remote interface java file
+     Correct Answer : 2
+Q74. Which of the following is not part of a JMS Message?
+     1.  Header
+     2.  Properties
+     3.  Body
+     4.  Footer
+     Correct Answer : 4
+Q75. What is object mapping?
+     1.  The process of converting a class diagram to Java code.
+     2.  A program that emulates a mainframe terminal and passes user input to the mainframe.
+     3.  The process of building object wrappers around Java interfaces. This allows the legacy system to interact with your Java application.
+     4.  The process of building object wrappers around legacy interfaces. This makes the legacy system available in an OO fashion
+     Correct Answer : 4
+Q76. An object which implements the interfaces java.rmi.Remote and java.io.Serializable is being sent as a method parameter from one JVM to another. How would it be sent by RMI?
+     1.  RMI will serialize the object and send it.
+     2.  RMI will send the stub of the object.
+     3.  Either A or B Throws an exception.
+     4.  None
+     Correct Answer : 2
+Q77. You have designed an application that allows customers to buy chapters of e–books. Due to the success of the project, this will be launched as a worldwide application. In the process of converting this application to be suitable for worldwide use, which o
+     1.  java.text package
+     2.  java.lang.Integer Class
+     3.  java.lang.Number Class
+     4.  java.international package
+     Correct Answer : 1
+Q78. The new features in the JDBC 2.0 API is the ability to move a result set`s cursor backward as well as forward.
+     Correct Answer : True
+Q79. JDBC-ODBC Bridge support multiple concurrent open statements per connection
+     Correct Answer : True
+Q80. Which of the following is false regarding the Type 3 JDBC driver
+     1.  A Type 3 driver is a JDBC-Net pure Java driver
+     2.  This translates JDBC calls into a database -dependent net protocol.
+     3.  Vendors of database middleware products can implement this type of driver into their products to provide interoperability with the greatest number of database servers.
+     4.  option A & B above
+     Correct Answer : 2
+Q81. Which of the following allows phantom read in JDBC, connection class?
+     1.  TRANSACTION_READ_UNCOMMITTED
+     2.  TRANSACTION_READ_ COMMITTED
+     3.  TRANSACTION_SERIALIZABLE
+     4.  TRANSACTION_REPEATABLE_READ
+     Correct Answer : 1
+Q82. Which will survive an EJB server crash?
+     1.  Stateful session bean instances
+     2.  Stateless session bean instances
+     3.  Message-driven bean instances
+     4.  An entity bean
+     Correct Answer : 4
+Q83. Choose the statement that best describes the relationship between JSP and servlets
+     1.  Servlets are built on JSP semantics and all servlets are compiled to JSP pages for runtime usage.
+     2.  JSP and servlets are unrelated technologies.
+     3.  Servlets and JSP are competing technologies for handling web requests. Servlets are being superseded by JSP, which is preferred. The two technologies are not useful in combination.
+     4.  JSPs are built on servlet semantics and all JSPs are compiled to servlets for runtime usage.
+     Correct Answer : 4
+Q84. What is a benefit of using JavaBeans to separate business logic from presentation markup within the JSP environment?
+     1.  It allows the JSP to access middleware.
+     2.  It creates a cleaner role separation between the web-production team and the software development team, so that the web-production team can focus on presentation markup, while the software team can focus on building reusable software components for helping to generate dynamic displays.
+     3.  It provides a dynamic markup environment, such that JavaBeans are integrated seamlessly with the template presentation content, in order to create the dynamic display for the client. 
+     4.  It provides the developer with full access to the Java 2 Platform Enterprise Edition (J2EE), which is unavailable from outside the JavaBean environment. 
+     Correct Answer : 2
+Q85. If you use container-managed transaction demarcation, you can set a message-driven bean to participate in a transaction. To ensure that message delivery from the message destination to the message-driven bean is part of the subsequent transactional work, set the message-driven beans transaction attribute (in the deployment descriptor) to 
+     1.  Not Supported 
+     2.  Mandatory 
+     3.  Required 
+     4.  Supports 
+     Correct Answer : 2
+Q86. Why use RequestDispatcher to forward a request to another resource, instead of using a sendRedirect?
+     1.  Redirects are no longer supported in the current servlet API. 
+     2.  Redirects are not a cross-platform portable mechanism. 
+     3.  The RequestDispatcher does not use the reflection API. 
+     4.  The RequestDispatcher does not require a round trip to the client, and thus is more efficient and allows the server to maintain request state. 
+     Correct Answer : 4
+Q87. Choose the statement that best describes how to connect JSP pages and Enterprise JavaBeans (EJBs):
+     1.  Lookup the EJBs from within a JSP, but use the EJBs from within a basic JavaBean. 
+     2.  Lookup and use the EJBs from a separate business delegate. The JavaBeans that work with JSP pages are clients to these business delegates and know nothing about EJB specifics. 
+     3.  Lookup and use the EJBs from within a JSP page, but only as remote references. 
+     4.  Lookup the EJBs from within a servlet, delegating usage to specific JSP pages. 
+     Correct Answer : 2
+Q88. Which of the following will not cause a JDBC driver to be loaded and registered with the DriverManager? 
+     1.  Class.forName(driverString); 
+     2.  new DriverClass(); 
+     3.  Include driver name in jdbc.drivers system property 
+     4.  None of the above 
+     Correct Answer : 1
+Q89. What is the difference between doing an include or a forward with a RequestDispatcher?
+     1.  The forward method transfers control to the designated resource, while the include method invokes the designated resource, substitutes its output dynamically in the display, and returns control to the calling page. 
+     2.  The two methods provide the same functionality, but with different levels of persistence. 
+     3.  The forward method is deprecated as of JSP 1.1 and the include method should be used in order to substitute portions of a dynamic display at runtime. 
+     4.  The include method transfers control to a dynamic resource, while the forward method allows for dynamic substitution of another JPS pages output, returning control to the calling resource. 
+     Correct Answer : 1
+Q90. Which type of enterprise bean is particularly well suited for developing a JAX-RPC service endpoint interface for a Web service?
+     1.  A messaged-driven bean 
+     2.  An entity bean 
+     3.  A stateless session bean 
+     4.  A stateful session bean 
+     Correct Answer : 3
+Q91. What type of enterprise bean is used to embody application processing state information
+     1.  javax.ejb.EnterpriseBean 
+     2.  javax.rmi.Remote 
+     3.  javax.ejb.SessionBean 
+     4.  javax.ejb.EntityBean 
+     Correct Answer : 3
+Q92. When using a JavaBean to get all the parameters from a form, what must the property be set to (??? in the following code) for automatic initialization? 
+< jsp:useBean id="fBean" class="govi.FormBean" scope="request"/> 
+< jsp:setProperty name="fBean" property="???" /> 
+< jsp:forward page="/servlet/JSP2Servlet" /> 
+     1.  * 
+     2.  all 
+     3.  @
+     4.  =
+     Correct Answer : 1
+Q93. Which of the following can not be used as the scope when using a JavaBean with JSP
+     1.  application
+     2.  session
+     3.  request
+     4.  response 
+     Correct Answer : 4
+Q94. The implicit JSP objects like request, response, and out are only visible in the _jspService() method
+     Correct Answer : True
+Q95. Which of the following statements makes your compiled JSP page implement the SingleThreadModel interface
+     1.   
+     2.   
+     3.  all of the above
+     4.  none of the above
+     Correct Answer : 2
+Q96. With Database metadata/ Resultset metadata 
+     1.  You can get information without establishing connection.
+     2.  Information about database/Resultset can be obtained.
+     3.  Can be used to save some database/Resultset information.
+     4.  None of the above
+     Correct Answer : 2
+Q97. Select statements, which are valid for Cookie
+     1.  Cookies are transferred to HTTP Header
+     2.  Cookie is name and Object pair
+     3.  Cookies can be disabled on client browser
+     4.  Cookies should be used to give better client interaction but should not be used where business logic is dependent on them
+     Correct Answer : 3
+Q98. Which directive that contains references to custom tags must appear in the JSP page?
+     1.  Include
+     2.  Taglib
+     3.  Page
+     4.  All the above
+     Correct Answer : 2
+Q99. For a CMP entity bean, if the data needs to be reformatted or 
+compressed before saving to the database which method is used?
+     1.  ejbStore
+     2.  ejbLoad
+     3.  ejbSave
+     4.  ejbCreate
+     Correct Answer : 1
+Q100. You add web components to a J2EE application in a package called WAR. 
+A WAR has a specific hierarchical directory strcture.Which of the following directory stores the deployment descriptor for a web application located in "App" directory?
+     1.  App/WEB-INF/public_html
+     2.  App/WEB-INF/classes
+     3.  App/WEB-INF
+     4.  App/WEB-INF/lib
+     Correct Answer : 3
+
+ 
